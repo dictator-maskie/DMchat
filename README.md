@@ -69,3 +69,4 @@ DMchat is a private, WhatsApp-style encrypted chat app for Android. Connect via 
   - Zero broad storage permissions (uses Android Photo Picker and SAF)
 
 ---
+Telegram channel: https://t.me/DMchat_Official
